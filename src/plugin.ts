@@ -43,6 +43,20 @@ export const GroupedLegend: Plugin<'line' | 'bar', GroupedLegendOptions> = {
     canvasContainerHtml.appendChild(canvasHtml);
   },
   /**
+     * Restore HTML structure modified in start()
+     */
+  beforeDestroy: (chart: Chart): void => {
+    // The cast is safe, as HTML was structured that way in start()
+    const canvasContainerHtml = chart.canvas.parentElement as HTMLElement;
+    // The cast is safe, as HTML was structured that way in start()
+    const globalContainerHtml = canvasContainerHtml.parentElement as HTMLElement;
+    // The cast is safe, as HTML was structured that way in start()
+    const externalContainerHtml = globalContainerHtml.parentElement as HTMLElement;
+
+    externalContainerHtml.removeChild(globalContainerHtml);
+    externalContainerHtml.appendChild(chart.canvas);
+  },
+  /**
      * Regenerates grouped legend HTML.
      */
   afterUpdate: (chart: Chart, _args: { mode: UpdateMode }, options: GroupedLegendOptions): void => {
