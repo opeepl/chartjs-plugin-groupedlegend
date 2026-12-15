@@ -17,7 +17,7 @@ npm install chartjs-plugin-groupedlegend
 
 ## Usage
 
-Check out the example [here](/example/). Run the code with `npm run dev`.
+Check out the example [here](/example/). It uses the plugin from this repository (`file:..`), so run `npm install` in both the repository root and `example/`, then run `npm run dev` in `example/`. This builds the plugin first and then starts Parcel.
 
 ## Options
 

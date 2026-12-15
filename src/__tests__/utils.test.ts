@@ -10,5 +10,4 @@ describe('setStyles', () => {
     expect(style.backgroundColor).toBe('red');
     expect(style.color).toBe('blue');
   });
-}
-);
+});

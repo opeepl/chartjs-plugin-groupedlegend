@@ -3,13 +3,20 @@
     "version": "0.0.0",
     "private": true,
     "scripts": {
+        "predev": "npm --prefix .. run build",
         "dev": "parcel index.html"
     },
     "dependencies": {
-        "@opeepl/chartjs-plugin-groupedlegend": "^1.1.1",
-        "chart.js": "^4.3.3"
+        "@opeepl/chartjs-plugin-groupedlegend": "file:..",
+        "chart.js": "^4.6.3"
     },
     "devDependencies": {
-        "parcel": "^2.9.3"
+        "parcel": "^2.16.4"
+    },
+    "overrides": {
+        "@lezer/lr": "1.4.13"
+    },
+    "alias": {
+        "chart.js": "./node_modules/chart.js"
     }
 }
