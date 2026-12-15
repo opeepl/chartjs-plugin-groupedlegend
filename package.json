@@ -22,7 +22,7 @@
         "plugin",
         "legend"
     ],
-    "author": "Opeepl Aps",
+    "author": "Opeepl ApS",
     "license": "MIT",
     "files": [
         "dist/**/*"
