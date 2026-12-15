@@ -36,6 +36,7 @@ export class Styles {
     };
   }
 
+  // eslint-disable-next-line complexity
   get legendContainer(): Partial<CSSStyleDeclaration> {
     const font = toFont(this.chartOptions.plugins?.legend?.labels?.font as Partial<FontSpec>);
     const position = this.chartOptions.plugins?.groupedlegend?.position ?? 'top';

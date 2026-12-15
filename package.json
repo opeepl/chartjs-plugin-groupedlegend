@@ -7,22 +7,22 @@
     "scripts": {
         "test": "jest --config jestconfig.json",
         "build": "tsc",
-        "lint": "eslint . --ext .ts",
-        "lint-and-fix": "eslint . --ext .ts --fix"
+        "lint": "eslint .",
+        "lint-and-fix": "eslint . --fix"
     },
     "repository": {
         "type": "git",
         "url": "git+https://github.com/opeepl/chartjs-plugin-groupedlegend.git"
     },
     "publishConfig": {
-      "registry": "https://npm.pkg.github.com"
+        "registry": "https://npm.pkg.github.com"
     },
     "keywords": [
         "chartjs",
         "plugin",
         "legend"
     ],
-    "author": "Opeepl Aps",
+    "author": "Opeepl ApS",
     "license": "MIT",
     "files": [
         "dist/**/*"
@@ -32,15 +32,17 @@
     },
     "homepage": "https://github.com/opeepl/chartjs-plugin-groupedlegend#readme",
     "devDependencies": {
-        "@types/jest": "^28.1.1",
-        "@typescript-eslint/eslint-plugin": "^5.27.0",
-        "@typescript-eslint/parser": "^5.27.0",
-        "chart.js": "^4.4.0",
-        "eslint": "^8.17.0",
+        "@eslint/eslintrc": "^3.3.7",
+        "@eslint/js": "^10.0.1",
+        "@types/jest": "^30.0.0",
+        "chart.js": "^4.6.3",
+        "eslint": "^10.17.0",
         "eslint-config-chartjs": "^0.3.0",
-        "jest": "^28.1.0",
-        "ts-jest": "^28.0.4",
-        "typescript": "^4.7.3"
+        "globals": "^17.15.0",
+        "jest": "^30.5.2",
+        "ts-jest": "^29.4.15",
+        "typescript": "^6.0.3",
+        "typescript-eslint": "^8.75.0"
     },
     "peerDependencies": {
         "chart.js": "^3.0.0 || ^4.0.0"
